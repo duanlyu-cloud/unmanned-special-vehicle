@@ -1,5 +1,10 @@
 # 改装特种车无人化装拆系统 —— 全案总体方案与上游 ROS2 实现
 
+[![ROS 2](https://img.shields.io/badge/ROS%202-C%2B%2B%20%2F%20Python-22314E?logo=ros&logoColor=white)](#3-上游系统本仓库)
+[![Manipulator](https://img.shields.io/badge/Manipulator-AR4%206--DOF%20Arm-3b82f6)](#2-系统总体方案)
+[![Architecture](https://img.shields.io/badge/Control-3--Tier%20Autonomous%20Loop-0f766e)](#2-系统总体方案)
+[![License](https://img.shields.io/badge/License-Proprietary-64748b)](./LICENSE)
+
 > © 鄂尔多斯翔天飞宇　|　本仓库为项目**上游系统（个人技术负责部分）**的公开代码库，并沉淀项目**全案总体方案**
 
 ---
